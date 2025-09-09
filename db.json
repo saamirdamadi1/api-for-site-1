@@ -1,0 +1,130 @@
+[
+    {
+        "id": 1,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/5bfb50ff57e3b76dc23fce94ee0a2f47cd700252_1754394055.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80",
+        "name": "لپ تاپ 16 اینچی ایسوس مدل TUF Gaming F16 FX607VU-RL079-Core 5 210H-16GB DDR5 4800MHz-512GB SSD-RTX4050 6GB-FHD 144Hz",
+        "price": "۷۷,۴۹۹,۰۰۰",
+        "discount": " ۷۹,۵۰۰,۰۰۰",
+        "cat": "لپ‌تاپ"
+    },
+    {
+        "id": 2,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/07452e880323b7c419bd9a833f61c9dcd4d21a2a_1747210590.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80",
+        "name": "لپ تاپ 15.6 اینچی ایسوس مدل TUF Gaming F15 FX507VV-LP139-i7 13620H-16GB DDR5-512GB SSD-RTX4060-FHD",
+        "price": "۱۰۵,۴۹۹,۰۰۰",
+        "discount": "۱۰۸,۰۰۰,۰۰۰",
+        "cat": "لپ‌تاپ"
+    },
+    {
+        "id": 3,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/61edc98a0019d9914cced6300595e59cda41c1ae_1755589100.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80",
+        "name": "لپ تاپ 15.6 اینچی ایسوس مدل Vivobook 15 F1504VA-NJ2032-i5 1334U-8GB DDR4-512GB SSD-TFT",
+        "price": "۳۷,۰۹۹,۰۰۰",
+        "discount": "۳۸,۰۰۰,۰۰۰",
+        "cat": "لپ‌تاپ"
+    },
+    {   
+        "id": 4,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/1f41bfc4ecb811075d95114697d4dee22a043b82_1754475052.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "لپ تاپ 14 اینچی اچ‌ پی مدل OmniBook 5 Flip 14-fp0023dx-Core 7 150U-16GB LPDDR5 5200MHz-2TB SSD-Touch-Backlit-W - کاستوم شده",
+        "price": "۸۵,۹۰۰,۰۰۰",
+        "discount": "۱۲۸,۰۰۰,۰۰۰",
+        "cat": "لپ‌تاپ"
+    },
+    {
+        "id": 5,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/5af568b4909435c6a215ad5e728e902db234b673_1736597759.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "گوشی موبایل اپل مدل iPhone 16 CH دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت",
+        "price": "۸۹,۳۹۹,۰۰۰",
+        "discount": " ۹۰,۶۹۹,۰۰۰",
+        "cat": "موبایل"
+    },
+    {
+        "id": 6,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/c7c8d58715dc953df61c04db67c626aca880dc76_1726471281.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "گوشی موبایل شیائومی مدل Redmi 13 دو سیم کارت ظرفیت 256 گیگابایت و رم 8 گیگابایت",
+        "price": "۱۰,۶۸۷,۲۰۰",
+        "discount": "۱۱,۶۸۷,۲۰۰",
+        "cat": "موبایل"
+    },
+    {
+        "id": 7,
+        "img": "https://www.technolife.com/image/color_image_TLP-107623_1a1a1a_00eb1dd5-d4ae-4328-8f06-a5164dd95180.png",
+        "name": "گوشی موبایل ژیواکو مدل F152 ظرفیت 32 مگابایت دو سیم کارت",
+        "price": "۸۴۹,۰۰۰",
+        "discount": "۹۰۰,۰۰۰",
+        "cat": "موبایل"
+    },
+    {
+        "id": 8,
+        "img": "https://www.technolife.com/image/color_image_TLP-99485_383fcbbc-d28d-4822-9545-799de5ab3de7.png",
+        "name": "گوشی موبايل سامسونگ Galaxy A56 5G ظرفیت 256 گیگابایت رم 8 گیگابایت - ویتنام",
+        "price": "۳۲,۵۰۰,۰۰۰",
+        "discount": "۳۴,۲۰۰,۰۰۰",
+        "cat": "موبایل"
+    },
+    {
+        "id": 9,
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREFUwEl4eoFYPIqY8ouLaKkXcLpmGP_Nvwzg&s",
+        "name": "هدفون بلوتوثی لیتو کد LB010 2024",
+        "price": "۳۴۹,۰۰۰",
+        "discount": "۲,۲۰۰,۰۰۰",
+        "cat": "هدست"
+    },
+    {
+        "id": 10,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/ff793da482096f5d6d0379286b73825940427d61_1740934976.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "هدست بلوتوثی لیتو مدل LB08 2024",
+        "price": "۳۴۹,۰۰۰",
+        "discount": "۲,۴۰۰,۰۰۰",
+        "cat": "هدست"
+    },
+    {
+        "id": 11,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/6844b543420d3538655425a3834cd8cfe5944861_1747503452.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "هدفون بلوتوثی مدل ANC",
+        "price": "۵۵۰,۰۰۰",
+        "discount": "۵,۰۰۰,۰۰۰",
+        "cat": "هدست"
+    },
+    {
+        "id": 12,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/1f7bd3c78228245290869db16da997287425259a_1751877713.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "هدفون بلوتوثی رداستون مدل D9 OWS",
+        "price": "۱۹۹,۰۰۰",
+        "discount": "۱,۲۰۰,۰۰۰",
+        "cat": "هدست"
+    },
+    {
+        "id": 13,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/e1cb011c1002f615609286ab749e9336ebc6bba5_1755771368.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "تلویزیون ال ای دی هوشمند اسنوا مدل SSD-55LS510U سایز 55 اینچ",
+        "price": "۲۸,۰۳۸,۸۰۰",
+        "discount": "۳۲,۹۵۰,۰۰۰",
+        "cat": "سایر"
+    },
+    {
+        "id": 14,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/604f1057a2c0f6cb30dce26f39521da9d7504405_1691315802.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "کاور قاب تک مدل SILICONEGH مناسب برای گوشی موبایل سامسونگ Galaxy A71",
+        "price": "۹۷,۵۰۰",
+        "discount": "۱۲۵,۰۰۰",
+        "cat": "سایر"
+    },
+    {
+        "id": 15,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/80f9dca34c8f538f1b93eda1b3e6820a7047ba45_1754252368.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "کنسول بازی سونی مدل PlayStation 5 Slim ریجن اروپا سری 2016A نسخه دیسک‌خور ظرفیت یک ترابایت",
+        "price": "۴۸,۷۹۹,۰۰۰",
+        "discount": "۴۹,۹۹۹,۰۰۰",
+        "cat": "سایر"
+    },
+    {
+        "id": 16,
+        "img": "https://dkstatics-public.digikala.com/digikala-products/81f665a3427e8effd9702d945f575c386f6ceeac_1755780859.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/format,webp/quality,q_90",
+        "name": "اسپیکر بلوتوثی قابل حمل پارتی باکس مدل QL - 6603",
+        "price": "۶,۴۵۰,۰۰۰",
+        "discount": "۱۴,۵۰۰,۰۰۰",
+        "cat": "سایر"
+    }
+    ]
